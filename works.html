@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>作品頁</title>
+
+        <style>
+            :root{
+                --pink-light: rgb(255, 233, 239);
+                --pink: rgb(235, 185, 198);
+                --white: rgb(255, 255, 255);
+                --blue: rgb(27, 98, 173);
+                --blue-deep: rgb(14, 60, 110);
+            }
+
+            body{
+                background-color: var(--pink-light);
+                color: var(--blue-deep);
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 20px;
+            }
+
+            a{
+                padding: 10px 24px;
+                background-color: var(--blue);
+                border-radius: 12px;
+                text-decoration: none;
+                color: var(--white);
+                margin: 0 6px;
+                display: inline-block;
+                border: 2px solid var(--blue-deep);
+            }
+
+            a:hover{
+                background-color: var(--pink);
+                color: var(--blue-deep);
+                border: 2px solid var(--blue-deep);
+            }
+
+            .nav{
+                text-align: center;
+                margin-bottom: 30px;
+            }
+
+            .work-box{
+                background-color: var(--white);
+                color: var(--blue-deep);
+                border-radius: 14px;
+                padding: 28px;
+                max-width: 900px;
+                margin: 30px auto;
+
+                display: flex;
+                align-items: flex-start;
+                gap: 22px;
+
+                border: 3px solid var(--blue);
+                box-shadow: 0 8px 0 var(--pink);
+            }
+
+            .work-img{
+                width: 340px;
+                max-width: 45%;
+                height: 240px;
+                object-fit: cover;
+                flex-shrink: 0;
+
+                border-radius: 14px;
+                border: 3px solid var(--blue);
+                box-shadow: 0 6px 0 var(--pink);
+            }
+
+            .work-text h2{
+                margin-top: 0;
+                color: var(--blue-deep);
+            }
+
+            ul{
+                margin: 10px 0 0 18px;
+                padding: 0;
+            }
+
+            li{
+                margin-bottom: 8px;
+                line-height: 1.7;
+            }
+
+            @media screen and (max-width: 800px){
+                .work-box{
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                .work-img{
+                    max-width: 100%;
+                    width: 100%;
+                    height: 240px;
+                }
+            }
+
+            @media screen and (max-width: 400px){
+                body{
+                    margin: 12px;
+                }
+
+                a{
+                    width: 100%;
+                    margin: 6px 0;
+                    text-align: center;
+                }
+
+                .work-box{
+                    padding: 20px;
+                }
+
+                .work-img{
+                    height: 200px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav class="nav">
+            <a href="index.html">首頁</a>
+            <a href="works.html">作品頁</a>
+            <a href="about.html">關於我</a>
+        </nav>
+
+        <h1 style="text-align:center;">作品頁</h1>
+
+        <div class="work-box">
+            <img src="002.png" alt="作品一" class="work-img">
+            <div class="work-text">
+                <h2>作品一｜高中臨摹練習</h2>
+                <ul>
+                    <li>作品類型：插畫</li>
+                    <li>使用工具：CLIP</li>
+                    <li>作品說明：這是高中時抒發用的臨摹作品，
+                      是一首歌的曲繪，<br>因為深有共鳴把主角換成了我自己，但這張畫到一半我就因為最喜歡的
+                      <br>V宣布畢業跑去哭哭了QWQ</li>
+              
+                </ul>
+            </div>
+        </div>
+
+        <div class="work-box">
+            <img src="001.jpg" alt="作品二" class="work-img">
+            <div class="work-text">
+                <h2>作品二｜高中美展</h2>
+                <ul>
+                    <li>作品類型：平面設計</li>
+                    <li>使用工具：PS、CLIP</li>
+                    <li>作品說明：這是高中當選手時壓力很大，
+                      所以對美展處於隨意創作<br>的心態結果意外獲得全國佳作的作品，也是很神奇阿-w-<br>
+                      作品風格融合了我很喜歡的一些暗黑風格。</li>
+              
+                </ul>
+            </div>
+        </div>
+
+        <div class="work-box">
+            <img src="004.png" alt="作品三" class="work-img">
+            <div class="work-text">
+                <h2>作品三｜大一動畫人物設計稿</h2>
+                <ul>
+                    <li>作品類型：插畫</li>
+                    <li>使用工具：CLIP</li>
+                    <li>作品說明：這是還是小大一的時候做的第一支動畫裡的人物設定，<br>
+                      當時畫的很用心，現在看還是很滿意的! 果然是還有熱忱跟自信的時候<br>
+                      產出的作品阿TT</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="work-box">
+            <img src="003.png" alt="作品四" class="work-img">
+            <div class="work-text">
+                <h2>作品四｜演唱會應援小卡</h2>
+                <ul>
+                    <li>作品類型：插畫</li>
+                    <li>使用工具：CLIP</li>
+                    <li>作品說明：這大概是我最感受到能量跟肯定的時期的作品了，<br>
+                      原本只是心血來潮畫了藤井風的海報圖，沒想到趕上了我人生第一場演唱會! 
+                      第一次在脆上發應援小卡就收穫600讚真的給了我很多信心。</li>
+                </ul>
+            </div>
+        </div>
+
+    </body>
+</html>

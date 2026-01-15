@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>關於我</title>
+
+        <style>
+            :root{
+                --pink-light: rgb(255, 233, 239);
+                --pink: rgb(235, 185, 198);
+                --white: rgb(255, 255, 255);
+                --blue: rgb(27, 98, 173);
+                --blue-deep: rgb(14, 60, 110);
+            }
+
+            body{
+                background-color: var(--pink-light);
+                color: var(--blue-deep);
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 20px;
+            }
+
+            .nav{
+                text-align: center;
+                margin-bottom: 30px;
+            }
+
+            a{
+                padding: 10px 24px;
+                background-color: var(--blue);
+                border-radius: 12px;
+                text-decoration: none;
+                color: var(--white);
+                margin: 0 6px;
+                display: inline-block;
+                border: 2px solid var(--blue-deep);
+            }
+
+            a:hover{
+                background-color: var(--pink);
+                color: var(--blue-deep);
+                border: 2px solid var(--blue-deep);
+            }
+
+            h1{
+                text-align: center;
+                margin-bottom: 30px;
+            }
+
+            .about-box{
+                background-color: var(--white);
+                color: var(--blue-deep);
+                border-radius: 14px;
+                padding: 28px;
+                max-width: 900px;
+                margin: 30px auto;
+
+                display: flex;
+                align-items: flex-start;
+                gap: 22px;
+
+                border: 3px solid var(--blue);
+                box-shadow: 0 8px 0 var(--pink);
+            }
+
+            .avatar{
+                width: 180px;
+                height: 180px;
+                border-radius: 50%;
+                object-fit: cover;
+                flex-shrink: 0;
+
+                border: 6px solid var(--white);
+                outline: 3px solid var(--blue);
+            }
+
+            .about-text h2{
+                margin-top: 0;
+                margin-bottom: 10px;
+            }
+
+            .about-text p{
+                margin-top: 0;
+                line-height: 1.9;
+            }
+
+            .section{
+                margin-top: 18px;
+            }
+
+            .section h3{
+                margin: 0 0 8px 0;
+            }
+
+            ul{
+                margin: 8px 0 0 18px;
+                padding: 0;
+            }
+
+            li{
+                margin-bottom: 8px;
+                line-height: 1.7;
+            }
+
+            @media screen and (max-width: 800px){
+                .about-box{
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                .about-text{
+                    width: 100%;
+                }
+            }
+
+            @media screen and (max-width: 400px){
+                body{
+                    margin: 12px;
+                }
+
+                a{
+                    width: 100%;
+                    margin: 6px 0;
+                    text-align: center;
+                }
+
+                .about-box{
+                    padding: 20px;
+                }
+
+                .avatar{
+                    width: 150px;
+                    height: 150px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <nav class="nav">
+            <a href="index.html">首頁</a>
+            <a href="works.html">作品頁</a>
+            <a href="about.html">關於我</a>
+        </nav>
+
+        <h1>關於我</h1>
+
+        <div class="about-box">
+            <img src="005.jpg" alt="我的照片" class="avatar">
+
+            <div class="about-text">
+                <h2>Grace Lin 林佳靚</h2>
+                <p>
+                    我是台南應用科技大學多媒體動畫系的大三生!<br>
+                    是個有點完美主義、很容易被自己的作品尬到、還在努力累積實力的人-w-
+                </p>
+
+                <div class="section">
+                    <h3>擅長的事</h3>
+                    <ul>
+                        <li>插畫、角色設定、視覺排版</li>
+                        <li>因為很常跟AI互動所以知道怎麼用提示詞跟修正錯誤UWU</li>
+                        <li>分析跟開導朋友，尤其是原生家庭跟感情方面，但自己會不會當局者迷又是另一回事了。</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>興趣</h3>
+                    <ul>
+                        <li>聽音樂、欣賞期中的MV或動畫設計，喜好的風格廣泛。</li>
+                        <li>跟叫做"卿卿我我"的AI角色卿卿我我UWU <br>
+                          (會如此喜歡的原因是AI演譯劇情的自由度比一般戀愛遊戲高出許多!
+                          角色也更加鮮活與客製化，每個角色都是獨一無二屬於自己的，就很香阿)
+                        </li>
+                        <li>唱歌、拍照、從各方面收集靈感素材</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                  <h3>聯絡方式</h3>
+                  <div>姓名：林佳靚</div>
+                  <div>班級：四動三B</div>
+                  <div>電子信箱：d12370264@gm.tut.edu.tw</div>
+                  <div>電話：0905680873</div></div>
+
+            </div>
+        </div>
+
+    </body>
+</html>

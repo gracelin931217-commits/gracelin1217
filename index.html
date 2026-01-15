@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>我的作品集｜首頁</title>
+        <style>
+            :root{
+                --pink-light: rgb(255, 233, 239);
+                --pink: rgb(235, 185, 198);
+                --white: rgb(255, 255, 255);
+                --blue: rgb(27, 98, 173);
+                --blue-deep: rgb(14, 60, 110);
+            }
+
+            body{
+                background-color: var(--pink-light);
+                color: var(--blue-deep);
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 20px;
+                text-align: center;
+            }
+
+            nav{
+                margin-bottom: 30px;
+            }
+
+            a{
+                padding: 10px 24px;
+                background-color: var(--blue);
+                border-radius: 12px;
+                text-decoration: none;
+                color: var(--white);
+                margin: 0 6px;
+                display: inline-block;
+                border: 2px solid var(--blue-deep);
+            }
+
+            a:hover{
+                background-color: var(--pink);
+                color: var(--blue-deep);
+                border: 2px solid var(--blue-deep);
+            }
+
+            .avatar{
+                width: 180px;
+                height: 180px;
+                border-radius: 50%;
+                object-fit: cover;
+                margin: 30px auto 20px auto;
+                display: block;
+
+                border: 6px solid var(--white);
+                outline: 3px solid var(--blue);
+            }
+
+            .content-box{
+                background-color: var(--white);
+                color: var(--blue-deep);
+                border-radius: 14px;
+                padding: 30px;
+                max-width: 600px;
+                margin: 20px auto;
+
+                border: 3px solid var(--blue);
+                box-shadow: 0 8px 0 var(--pink);
+                text-align: left;
+                line-height: 1.9;
+            }
+
+            .content-box h2{
+                margin: 0 0 10px 0;
+                text-align: center;
+            }
+
+            .content-box ul{
+                margin: 10px 0 0 18px;
+                padding: 0;
+            }
+
+            @media screen and (max-width: 800px){
+                .content-box{
+                    padding: 24px;
+                    text-align: center;
+                }
+
+                .content-box ul{
+                    text-align: left;
+                }
+            }
+
+            @media screen and (max-width: 400px){
+                body{
+                    margin: 12px;
+                }
+
+                nav a{
+                    width: 100%;
+                    margin: 6px 0;
+                }
+
+                .avatar{
+                    width: 140px;
+                    height: 140px;
+                }
+
+                .content-box{
+                    padding: 20px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav>
+            <a href="index.html">首頁</a>
+            <a href="works.html">作品頁</a>
+            <a href="about.html">關於我</a>
+        </nav>
+
+        <img src="005.jpg" alt="我的頭貼" class="avatar">
+
+        <h1>我的個人作品集</h1>
+
+        <div class="content-box">
+            <h2>嗨！我是林佳靚 UWU</h2>
+
+            <p style="margin:0;">
+                這是我為期末作業製作的 <b>個人作品集網站</b>，  
+                雖然沒什麼東西可以放但我努力ㄌ，  
+                順便吐槽一下我的行李甚至還沒整理完要鼠掉了。
+            </p>
+
+            <p style="margin:12px 0 0 0;">
+                網站內容目錄：
+            </p>
+            <ul>
+                <li><b>作品頁：</b>4 件作品與簡短說明</li>
+                <li><b>關於我：</b>我的技能、興趣、聯絡方式</li>
+            </ul>
+        </div>
+
+    </body>
+</html>
